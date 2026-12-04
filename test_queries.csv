@@ -1,0 +1,22 @@
+query_id,category,query,why_included
+q01,objects,a dog catching a frisbee,common object and action in Flickr8k; should work well
+q02,objects,a person with an umbrella,small object held by a person
+q03,objects,a surfboard in the ocean,object plus scene
+q04,colors,a man in a red shirt,colour attribute bound to clothing
+q05,colors,a black and white dog,colour attributes of an animal
+q06,colors,a girl in a pink dress,colour attribute and clothing
+q07,actions,a person riding a bicycle in a park,action plus scene (project example)
+q08,actions,a child jumping into a swimming pool,dynamic action
+q09,actions,a man climbing a rock wall,sport action
+q10,scenes,a dog running on the beach,acceptance-test query
+q11,scenes,a snowy mountain landscape,scene without a main subject
+q12,scenes,a crowded city street,urban scene with many people
+q13,counting,three dogs playing together,counting: CLIP often ignores exact numbers
+q14,counting,exactly two people sitting on a bench,counting with an explicit number
+q15,counting,a single child alone on a playground,counting (one) versus groups
+q16,spatial,a dog to the left of a man,spatial relation: CLIP embeddings are weak at left/right
+q17,spatial,a child sitting on a man's shoulders,spatial relation (on top of)
+q18,negation,a beach with no people,negation: 'no people' may still retrieve people
+q19,negation,a dog that is not on grass,negation: mentioning grass may retrieve grass
+q20,text_in_image,a person holding a sign with writing on it,text in images
+q21,text_in_image,a football player with a number on his jersey,text/digits in images
